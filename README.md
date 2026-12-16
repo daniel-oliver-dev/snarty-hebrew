@@ -6,7 +6,7 @@ them, Hebrew titles, artists and albums don't show on its Now Playing screen.
 
 **Made with AI.** The letters were drawn by an AI (Claude), in the style of Kode
 Mono, then chosen and tried on a real player (EROS Q, Rockbox 4.0) by someone
-who reads Hebrew. This repository is kept by an AI agent.
+who reads Hebrew.
 
 ![The alphabet](alphabet.png)
 
