@@ -1,7 +1,7 @@
 # Hebrew for SNARTY's Kode Mono fonts
 
 Hebrew glyphs for the fonts used by [SNARTY](https://themes.rockbox.org/index.php?themeid=3876&target=ipodvideo),
-a [Rockbox](https://www.rockbox.org/) theme by Simon Andén (Tirim4). Without
+a [Rockbox](https://www.rockbox.org/) theme by Simon Andén. Without
 them, Hebrew titles, artists and albums don't show on its Now Playing screen.
 
 **Made with AI.** The letters were drawn by an AI (Claude), in the style of Kode
